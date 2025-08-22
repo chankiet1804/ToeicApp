@@ -7,6 +7,7 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
+    "scheme": "toeicapp",
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
@@ -35,6 +36,9 @@
       "eas": {
         "projectId": "9be176c6-fa41-4187-bddb-7c06c751c5ea"
       }
-    }
+    },
+    "plugins": [
+      "expo-router"
+    ]
   }
 }
